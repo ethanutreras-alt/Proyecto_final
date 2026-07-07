@@ -1,0 +1,14 @@
+pandas
+openpyxl
+matplotlib
+streamlit
+flask
+requests
+pydrive2
+google-generativeai 
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+pypdf
+python-dotenv
