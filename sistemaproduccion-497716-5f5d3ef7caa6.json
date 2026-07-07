@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "sistemaproduccion-497716",
+  "private_key_id": "5f5d3ef7caa609d4966887f00cd47f26b582fcad",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQC6QVqcW8oDGR4K\nyjE4jkBN7m7kA1eHDk1cpDP1rlVFnKkiq48GdyjxSZAx/uHAc0rpAI4rs5QT5xqx\n5WCuLofv7g7N8nnVhtsSRnEAwmFcn06HG/oJ4M39xhQpEA7zKlVud3kqXvjKDGwp\neNVrTOjcOTOJfG0tKaDL/rtHi005TCtN5xuJAeOsEQZLs7+eTMCVArKfctK/hnqD\nyw/X3AWvCB1R6Xw/ncquyUEXhh8K9N/V3HtOzrz8HncVBWYwhdbh8TAbqNMc33qU\nk71W35oIs4DMiwxSNqFHFm0QHMKkTmobjJ3tpHOYajzDqyb779IUksJI0KWSFxA+\nCn7prA0JAgMBAAECggEADhYYQMAOaKqTI5TEITdc9KfmOhdonL2/qxR+G4QaTd/5\nyLX55K7JaWo7XhSdRT1S+olAt1xnBBRT6AVliPba8BHsi7XdcgE3e0vZiwmobGVd\n/ojmoa2fVqSO7MYao1hdyrN9de9l2H4VBhPt7CYObG1lEO5YoXRHBXaX+mK2LfGM\nJ8PzEF6LHHeHldL6n0QWYulLToYExxBJlLdA9fSqj9v6VMVs+KGPp2PFmVeaY0Lv\nwf+JW9R5zjF3lkP3xRMDsvm/3QR/caJ6hRx2iMKvimUEsayoyYUA/qjxEUKJKhN8\nj1qiBIYG5VMM0qwTsE+A7dj6QoAWlOw1SsG7iVYSgQKBgQDsvEYjvt5FDK2Fl5C/\nldgjEBCJSoq9UDPYNMs2p2itOqoN5aJaP+Gtfcy8QsKIDviFqtbwWFVo8FgSf10w\nLZRCzCG3rMNzoaJVa2MVA/3U6zMt++HXtTHY04TvglW7V+jwY44NdBmjiOKXNdR8\nfdAhht/I3ASJAw8Guasq+QrV6QKBgQDJaXdLtA2yCs/i3uzFZftPFwBAHlJ93Zc+\nIm8/NjPx7eVy/XNveFWZ5rft2qrdGvVnhdTyu7SdYRyHkKTt7sKJoHCf7l+uPWSL\nriLpSX8G1btANhucXh7dfXZjfH7TnhJxLdKKN5VuS861ZiAXvKKo9/+Qk/STF+m7\n1pjMaJRqIQKBgCzFJlaYQBy62w4KrdstkWSAI0Bzkm1e/48B3PSHEGrCT2q1ZNDA\niANxaQipb3SfsCxHNMLbUbu4yE8nOw5jcEh5pl7AE26IwNR6rJBK4vQjTtiBbCKJ\nJ9Yjml5ZPbFiXLEpgrHUpQyiVIfYLEkm2fedNDEeOtVWeL8C2fYUhxIRAn9U+Clb\nxpoAgo8xJtq8bEmZFBsG8cPbVaB4lg5YnIVNiw9Bc6s/W4TBaJQvxBBRNw5QniU4\nQffwbQecKWlq908awJTC4815tGy2gMA5qsfsGj7k1+7OCOb8ifFoBx16KTWeibZI\nmSpxXYnW/T6MxQfaQMWQONr1MyFoHSBZG8WBAoGAU0G1VNUx70cVAhLLlUKbfXoL\n5HDSiy1yEBgw4409CUGaoFeFSpDZf1Y7HLlTtuXe3SxqnJy7678ilMRIY8UPw+rq\nitBkiMeywQ/qedPNDUcmRZ5pE38s3v75CUoQASKVofrI7JFvzRDdum0b+3ojfOc0\nS+ChYDZokUimJXFYpa4=\n-----END PRIVATE KEY-----\n",
+  "client_email": "produccion-nube-gruporepcon@sistemaproduccion-497716.iam.gserviceaccount.com",
+  "client_id": "110584468315414772342",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/produccion-nube-gruporepcon%40sistemaproduccion-497716.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

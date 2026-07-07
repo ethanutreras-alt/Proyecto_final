@@ -1,0 +1,17 @@
+[project]
+name = "proyecto-produccion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.198.0",
+    "google-auth>=2.55.1",
+    "google-auth-httplib2>=0.4.0",
+    "google-auth-oauthlib>=1.4.0",
+    "matplotlib>=3.11.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.3",
+    "pydrive2>=1.21.3",
+    "streamlit>=1.58.0",
+]
